@@ -1,0 +1,6 @@
+{
+  "name": "Mariya Film Studio",
+  "description": "AI filmmaking workspace for stories, consistent characters, cinematic scenes, Hindi dialogues, and video prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

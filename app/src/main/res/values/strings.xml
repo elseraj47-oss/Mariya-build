@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Mariya Film Studio</string>
+    <string name="brand_title">MARIYA AI FILM STUDIO</string>
+    <string name="brand_tagline">Create Cinematic Worlds With AI.</string>
+    <string name="nav_dashboard">Studio</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_create">AI Tools</string>
+    <string name="nav_characters">Cast</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_new_project">New Project</string>
+    <string name="action_save">Save</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copy_all">Copy All</string>
+    <string name="action_export_txt">Export TXT</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="msg_copied">Copied to clipboard</string>
+    <string name="msg_exported">TXT file saved successfully</string>
+    <string name="video_prompt_notice">100% Free Prompt Studio: Generates editable image and Seedance 2.5 video prompts locally on your device — no API keys, no credits, no billing.</string>
+    <string name="ai_engine_active">100% Free Local Pre-Production Engine (No API key • No billing)</string>
+</resources>
